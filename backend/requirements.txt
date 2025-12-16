@@ -1,0 +1,23 @@
+# fastapi
+# uvicorn[standard]
+# python-multipart
+# google-generativeai
+# faiss-cpu
+# langchain
+# pydantic
+# PyMuPDF
+# python-dotenv
+# aiofiles
+# requests
+
+
+fastapi==0.111.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+pydantic==2.6.2
+python-dotenv==1.0.1
+PyMuPDF==1.22.5
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+langchain==1.0.0a9
+google-generativeai==0.3.1
